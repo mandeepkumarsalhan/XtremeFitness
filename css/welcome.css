@@ -1,0 +1,252 @@
+.jumbotron {
+
+    width: calc(100%);
+	height: calc(500px);
+	background-image: url("../img/body1.jpg");
+    background-size: cover;
+	
+	color : #fff;
+	
+	 padding-left: 0px;
+    padding-top: 275px;
+    padding-bottom: 3px;
+}
+
+.navbar li p {
+   
+	 
+	margin-top: 15px;
+}
+
+.panel-default{
+
+  color:#DD3924;
+ border-color:#6CB515;
+}
+
+.panel-default .panel-heading {
+ color:#fff;
+ background-color:#6CB515;
+}
+
+.panel-warning{
+ border-color:#109206;
+ border-radius:16px;
+ 
+}
+
+.panel-warning .panel-heading {
+
+ border-top-right-radius: 16px;
+ border-top-left-radius: 16px;
+ color:#fff;
+ background-color:#109206;
+}
+
+.panel-warning .panel-body {
+
+border-radius:16px;
+ background-color:#fff;
+}
+
+.panel-primary{
+ border-color:#6CB515;
+}
+
+.panel-primary .panel-heading{
+   background-color:#4AABFF;
+}
+.custm  {
+ 
+ color :#11C7DC;
+}
+
+ 
+.copyright div {
+ color :#109206;
+}
+
+.copyright  span {
+
+ color :#000;
+}
+
+.copyright a {
+  color :#109206;
+}
+
+.copyright p {
+  color :#000;
+}
+
+
+.well
+{
+  background-color:#fff;
+}
+
+.btn-info
+{
+
+ font-size:30px;
+ background-color:#109206;
+ border-color:#109206;
+}
+ .btn-info  :hover :active {
+    background-color:#AE1044;
+    border-color:#AE1044;
+ }
+
+ .btn-success{
+     
+	    background-color:#109206;
+        border-color:#109206;
+ }
+ 
+  .btn-success  :hover :active {
+     background-color:#AE1044;
+      border-color:#AE1044; 
+ }
+footer{
+    width: 100%;
+	height: 300px;
+	background-image: url("../img/footer_body3.jpg");
+    background-size: cover;
+	 
+	 
+ }
+ 
+ .course{
+     background-color: #FFC72F;
+	 border-radius: 4px;
+	 padding:20px;
+	 margin:2px;
+ }
+ 
+ 
+ .selectcountry p,h4
+  {
+     color:#fff;
+	 background-color:#109206;
+  }
+  
+  .selectmodal
+  {
+      background-color:#109206;
+  }
+  
+   .selectmodal p{
+    color:#C80042;
+    background-color:#FED2E2;
+  }
+  .othercourse input
+  {
+  
+     display:none;
+  }
+  
+ 
+  
+  .qualificationtable table 
+  {
+   
+  }
+  
+  
+  
+  
+  @import "compass/css3";
+
+.table-editable {
+  position: relative;
+  
+  
+}
+
+.table-remove {
+  color: #700;
+  cursor: pointer;
+  
+  }
+ .table-remove:hover {
+    color: #f00;
+  
+}
+
+
+
+.table-add {
+  color: #070;
+  cursor: pointer;
+  position: absolute;
+  top: 8px;
+  right: 0;
+  }
+  
+ .table-add:hover {
+    color: #0b0;
+  }
+  
+  
+  .table-remove_b {
+  color: #700;
+  cursor: pointer;
+  
+  }
+ .table-remove_b:hover {
+    color: #f00;
+  
+}
+
+
+
+.table-add_b {
+  color: #070;
+  cursor: pointer;
+  position: absolute;
+  top: 8px;
+  right: 0;
+  }
+  
+ .table-add_b:hover {
+    color: #0b0;
+  }
+  
+  
+  .yeardesign 
+  {
+   border:none;
+   border-color : transparent;
+   background-color: transparent;
+   width : 50px;
+  }
+  
+   .qualificationdesign 
+  {
+   border:none;
+   border-color : transparent;
+   background-color: transparent;
+   width : 100px;
+  }
+  .registrationdesign
+  {
+    border:none;
+   border-color : transparent;
+   background-color: transparent;
+   width : 200px;
+  }
+   .boarddesign 
+  {
+   border:none;
+   border-color : transparent;
+   background-color: transparent;
+   width : 80px;
+  }
+  
+ 
+ 
+ 
+ .tableview_hide
+ {
+    display: none;
+ }

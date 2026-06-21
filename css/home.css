@@ -1,0 +1,58 @@
+.jumbotron{
+
+position:fixed;
+ height:calc(100%);
+ width: calc(100% );
+   background :transparent;
+  background-color: transparent;
+  border-color: transparent;
+  margin-left : calc(15%);
+  text-shadow: black 0.1em 0.3em 0.3em !important;
+}
+
+.jumbotron h1 {
+ 
+ margin-top: calc(13%);
+
+}
+
+.jumbotron p {
+ 
+  
+}
+
+ 
+.navbar {
+  
+  background :transparent;
+  background-color: transparent;
+  border-color: transparent;
+  height:calc(100%);
+  width: calc(100%);
+ background-image : url("../img/home4.jpg"); 
+  background-size : cover;
+}
+ 
+ 
+ .navbar li a {
+    color:#fff !important;
+}
+
+ .navbar-brand {
+     color:#000 !important;
+ }
+.navbar-nav{
+   
+	 background-color:#60A123 !important;
+	
+}
+.navbar li p {
+    color:#fff !important;
+	
+	margin-top: 15px;
+}
+.navbar-nav li a:hover, .navbar-nav li.active a {
+    color:#000 !important;
+    background-color:#60A123 !important;
+	}
+	

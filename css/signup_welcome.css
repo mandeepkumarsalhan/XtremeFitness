@@ -1,0 +1,214 @@
+.jumbotron {
+
+color : #fff;
+ background-color:#C80042;
+ height: 350px;
+}
+.jumbotron p {
+  font-size:30px;
+}
+.jumbotron h1, h5{
+  margin-top : 60px;
+}
+.panel-default{
+
+  color:#DD3924;
+ border-color:#6CB515;
+}
+
+.panel-default .panel-heading {
+ color:#fff;
+ background-color:#6CB515;
+}
+
+.panel-warning{
+ border-color:#A1AAB2;
+ border-radius:16px;
+ 
+}
+
+.panel-warning .panel-heading {
+
+ border-top-right-radius: 16px;
+ border-top-left-radius: 16px;
+ color:#fff;
+ background-color:#C80042;
+}
+
+.panel-warning .panel-body {
+
+border-radius:16px;
+ background-color:#fff;
+}
+
+.panel-primary{
+ border-color:#6CB515;
+}
+
+.panel-primary .panel-heading{
+   background-color:#4AABFF;
+}
+.custm  {
+ 
+ color :#11C7DC;
+}
+
+ 
+.copyright div {
+ color :#C80042;
+}
+
+.copyright  span {
+
+ color :#BFBEBE;
+}
+
+.copyright a {
+  color :#C80042;
+}
+
+.copyright p {
+  color :#BFBEBE;
+}
+
+
+.well
+{
+ 
+}
+
+.btn-info
+{
+
+ font-size:30px;
+ background-color:#C80042;
+ border-color:#C80042;
+}
+ .btn-info  :hover :active {
+    background-color:#AE1044;
+    border-color:#AE1044;
+ }
+
+footer{
+    width: 100%;
+	height: 300px;
+	background-image: url("footer.jpg");
+    background-size: cover;
+	 
+	 
+ }
+ 
+ .course{
+     background-color: #FFC72F;
+	 border-radius: 4px;
+	 padding:20px;
+	 margin:2px;
+ }
+ 
+ 
+ .selectcountry p
+  {
+     color:#fff;
+	 background-color:#C80042;
+  }
+  
+  
+  .othercourse input
+  {
+  
+     display:none;
+  }
+  
+ 
+  
+  .qualificationtable table 
+  {
+   
+  }
+  
+  
+  
+  
+  @import "compass/css3";
+
+.table-editable {
+  position: relative;
+  
+  
+}
+
+.table-remove {
+  color: #700;
+  cursor: pointer;
+  
+  }
+ .table-remove:hover {
+    color: #f00;
+  
+}
+
+
+
+.table-add {
+  color: #070;
+  cursor: pointer;
+  position: absolute;
+  top: 8px;
+  right: 0;
+  }
+  
+ .table-add:hover {
+    color: #0b0;
+  }
+  
+  
+  .table-remove_b {
+  color: #700;
+  cursor: pointer;
+  
+  }
+ .table-remove_b:hover {
+    color: #f00;
+  
+}
+
+
+
+.table-add_b {
+  color: #070;
+  cursor: pointer;
+  position: absolute;
+  top: 8px;
+  right: 0;
+  }
+  
+ .table-add_b:hover {
+    color: #0b0;
+  }
+  
+  
+  .yeardesign 
+  {
+   border:none;
+   border-color : transparent;
+   background-color: transparent;
+   width : 50px;
+  }
+  
+   .qualificationdesign 
+  {
+   border:none;
+   border-color : transparent;
+   background-color: transparent;
+   width : 100px;
+  }
+  
+   .boarddesign 
+  {
+   border:none;
+   border-color : transparent;
+   background-color: transparent;
+   width : 80px;
+  }
+  
+ 
