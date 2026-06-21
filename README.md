@@ -79,6 +79,6 @@ String PASSWORD = "<db_password>";
 
 ## Credits
 
-Designed by [Mandeep Salhan] &copy; 2016
+Designed by [Mandeep Salhan (KD Technology)] &copy; 2016
 
 ![Home3 Image](home3.jpg)&copy; 2016
